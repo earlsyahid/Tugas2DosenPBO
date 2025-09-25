@@ -1,0 +1,14 @@
+public class Pengurangan {
+    public static void main(String[] args) {
+        int x, y, z;
+        x = 42;
+
+        y = x--;
+        System.out.println("X berubah setelah y = x--");
+        System.out.println("x = " + x + ", y = " + y);
+
+        z = --x;
+        System.out.println("X berubah setelah z = --x");
+        System.out.println("x = " + x + ", z = " + z);
+    }
+}
